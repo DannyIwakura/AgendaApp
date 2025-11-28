@@ -1,0 +1,26 @@
+.primaryButton {
+    -fx-background-color: #00BFFF;
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px;
+}
+
+.botonEditar {
+    -fx-background-color: #FFD700;
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px;
+}
+
+.botonEliminar {
+    -fx-background-color: #FF8C00;
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px;
+}
+
+.imagen-container {
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px;
+}

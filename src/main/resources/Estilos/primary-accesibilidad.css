@@ -1,0 +1,31 @@
+AnchorPane {
+    -fx-font-size: 16pt;
+}
+
+.primaryButton {
+    -fx-background-color: greenyellow;
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px;  
+}
+
+.botonEditar {
+    -fx-background-color: yellow;
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px; 
+}
+
+.botonEliminar {
+    -fx-background-color: red;
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px; 
+}
+
+.imagen-container {
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px;
+}
+

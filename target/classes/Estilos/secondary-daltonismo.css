@@ -1,0 +1,27 @@
+.sleccionImagen {
+    -fx-background-color: violet;
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px;  
+}
+
+.botonCancelar {
+    -fx-background-color: #FF8C00;
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px; 
+}
+
+.botonAceptar {
+    -fx-background-color: #00BFFF;
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+    -fx-border-radius: 4px;  
+}
+
+.nombreCompleto {
+    -fx-text-fill: #FF8C00;
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+    -fx-effect: dropshadow(gaussian, black, 5, 0.5, 2, 2);
+}

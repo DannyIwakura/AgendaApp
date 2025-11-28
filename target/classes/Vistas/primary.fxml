@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="root" prefHeight="521.0" prefWidth="877.0" stylesheets="/estilos/primary-defecto.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controlador.PrimaryController">
+   <children>
+      <Button fx:id="primaryButton" layoutX="27.0" layoutY="184.0" onAction="#OnAbrirDialogo" styleClass="primaryButton" text="Crear nuevo" />
+      <Label fx:id="nombre" layoutX="378.0" layoutY="26.0">
+         <font>
+            <Font name="System Bold" size="21.0" />
+         </font>
+      </Label>
+      <TableView fx:id="tabla" layoutX="27.0" layoutY="221.0" prefHeight="288.0" prefWidth="831.0">
+        <columns>
+          <TableColumn fx:id="colNombre" prefWidth="232.0" text="Nombre" />
+          <TableColumn fx:id="colTelefono" prefWidth="357.0" text="Teléfono" />
+            <TableColumn fx:id="colCorreo" prefWidth="241.0" text="Correo" />
+        </columns>
+      </TableView>
+      <Button fx:id="primaryButton1" layoutX="114.0" layoutY="184.0" onAction="#OnEditarContacto" styleClass="botonEditar" text="Editar" />
+      <Button fx:id="primaryButton11" layoutX="167.0" layoutY="184.0" onAction="#OnEliminarContacto" styleClass="botonEliminar" text="Eliminar" />
+      <Label fx:id="telefono" layoutX="378.0" layoutY="63.0" />
+      <Label fx:id="correo" layoutX="378.0" layoutY="94.0" />
+      <Label fx:id="web" layoutX="378.0" layoutY="124.0" />
+      <MenuBar layoutX="6.0" layoutY="2.0" prefHeight="25.0" prefWidth="862.0">
+        <menus>
+          <Menu mnemonicParsing="false" text="Archivo">
+            <items>
+                  <MenuItem mnemonicParsing="false" onAction="#onAbrirDialogoInfo" text="Info" />
+              <MenuItem mnemonicParsing="false" onAction="#onCerrar" text="Cerrar" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Contacto">
+            <items>
+              <MenuItem mnemonicParsing="false" onAction="#OnAbrirDialogo" text="Crear" />
+                  <MenuItem mnemonicParsing="false" text="Editar" />
+                  <MenuItem mnemonicParsing="false" onAction="#OnEliminarContacto" text="Eliminar" />
+            </items>
+          </Menu>
+            <Menu mnemonicParsing="false" text="Estilos">
+              <items>
+                <MenuItem fx:id="estiloDefecto" mnemonicParsing="false" onAction="#aplicarEstiloDefecto" text="Por Defecto" />
+                  <MenuItem fx:id="estiloAccesibilidad" mnemonicParsing="false" onAction="#aplicarEstiloAccesibilidad" text="Accesibilidad" />
+                  <MenuItem fx:id="estiloDaltonismo" mnemonicParsing="false" onAction="#aplicarEstiloDaltonismo" text="Daltonismo" />
+              </items>
+            </Menu>
+        </menus>
+      </MenuBar>
+      <StackPane fx:id="imagenContainer" layoutX="200.0" layoutY="36.0" prefHeight="135.0" prefWidth="135.0" styleClass="imagen-container">
+            <children>
+                <ImageView fx:id="imagen" fitHeight="135.0" fitWidth="152.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../Images/por-defecto.png" />
+                    </image>
+                </ImageView>
+            </children>
+    </StackPane>
+
+   </children>
+</AnchorPane>
